@@ -1,0 +1,6 @@
+# Iesiri generate si fisiere temporare
+output/
+work/
+*.tmp
+__pycache__/
+node_modules/
